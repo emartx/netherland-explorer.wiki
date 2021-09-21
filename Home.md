@@ -1,22 +1,17 @@
 ### Welcome to Netherland Explorer wiki!
 
-This is a test project to provide a search algorithm on the Netherland cities, it uses a HashMap to improve the search speed.
-Also, it uses the virtualization technique to improve performance.
-
-You can see a live demo in the [Vercel](https://netherland-explorer.vercel.app/).
-
 ![](https://netherland-explorer.vercel.app/static/media/logo.64304619.png)
+
+## Algorithm
+It uses a HashMap to categories all the search items, according to their 2 first letters,
+So we have a pre-processed HashMap which can use it to search on a smaller set of data.
+
+## Virtualization
+_coming soon_
 
 ## User Interface
 
 The user interface is developed using [Material-UI version 4](https://v4.mui.com/)
-
-## Usage:
-* `npm run start`
-
-or
-
-* `yarn start`
 
 ## Support or Contact
 
